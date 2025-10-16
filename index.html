@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Cars Website</title>
+
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Luxury Cars</a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Exclusive Cars</h1>
+        
+        <div class="grid">
+            <div class="items">
+                <h3>BMW</h3>
+                <p>We have an exclusive BMW with a 300 horse power with a stunning 2liter twin turbo</p><img src="mecerdez.webp"  style="width:100%" width="600"></div>
+            </div>
+            
+            <div class="items">
+                <h3>Mercedes-Benz</h3>
+                <p>We have an exclusive Mercedes-Benz G-wagon with a 300horse power and a twin turbo engine</p><img src="download (1).jpg" style="width:100%"></div>
+            </div>
+            
+            <div class="items">
+                <h3>Audi</h3>
+                <p>We have an exclusive Audi with a fibre and leather interior and exclusive headlight display</p><img src="download (1).jpg" style="width:100%"></div>
+            </div>
+            
+            <div class="items">
+                <h3>Ferrari</h3>
+                <p>We have an exclusive Ferrari with a fibre interior and heater seats with a v-16 engine</p><img src="download (1).jpg" style="width:100%"></div>
+            </div>
+         <script>
+        
+        // Mobile menu toggle functionality
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+        </div>
+    </div>
+
+   
+</body>
+</html>
+
